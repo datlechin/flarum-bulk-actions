@@ -1,0 +1,166 @@
+.SelectionCheckbox {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+
+  .Checkbox-display {
+    font-size: 18px;
+  }
+  &.on .Checkbox-display {
+    color: var(--primary-color);
+  }
+  &.off .Checkbox-display {
+    color: var(--muted-color);
+  }
+
+  .DiscussionListItem-content > & {
+    align-self: stretch;
+    width: 44px;
+    margin-block: -12px;
+    margin-inline: -12px -14px;
+  }
+
+  .Post-header & {
+    vertical-align: middle;
+    min-width: 24px;
+    min-height: 24px;
+  }
+}
+
+.DiscussionListItem--selected,
+.Post--selected {
+  background: var(--discussion-list-item-bg-hover);
+}
+
+.BulkActionBar {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  min-height: 52px;
+  padding: 8px 12px;
+  pointer-events: auto;
+  background: var(--body-bg);
+  box-shadow: 0 2px 6px var(--shadow-color);
+
+  > * {
+    flex-shrink: 0;
+  }
+
+  .Button--link {
+    color: var(--control-color);
+  }
+}
+
+.BulkActionBar-summary {
+  display: flex;
+  align-items: center;
+}
+
+.BulkActionBar-count[disabled] {
+  opacity: 1;
+}
+
+.BulkActionBar-actions {
+  flex: 1 1 0;
+  min-width: 0;
+
+  > .OverflowingList {
+    display: flex;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    white-space: nowrap;
+  }
+}
+
+.BulkActionBar-progress {
+  display: flex;
+  flex: 1;
+  align-items: center;
+  gap: 12px;
+  padding-inline-start: 13px;
+
+  > .Button {
+    margin-inline-start: auto;
+  }
+}
+
+// Keeps the end of the page, and alerts, clear of the bar.
+.App-content:has(.BulkActionBar) {
+  padding-bottom: 72px;
+}
+body:has(.BulkActionBar) .AlertManager {
+  bottom: 72px;
+}
+
+@media @phone {
+  .BulkActionBar {
+    position: fixed;
+    bottom: 0;
+    inset-inline: 0;
+    z-index: var(--zindex-composer);
+    padding-bottom: ~"calc(8px + env(safe-area-inset-bottom, 0px))";
+
+    .App-composer:has(.Composer.visible.minimized) & {
+      bottom: 46px;
+    }
+  }
+}
+
+@media @tablet-up {
+  .BulkActionBar {
+    border-radius: var(--border-radius) var(--border-radius) 0 0;
+  }
+
+  // Physical sides, because core pads .Post that way in RTL too.
+  .Post--selected {
+    margin-left: calc(~"-1 * var(--post-padding)");
+    padding-left: var(--post-padding);
+  }
+}
+
+@media @desktop-up {
+  .BulkActionBar {
+    margin-inline-start: 220px;
+    margin-inline-end: -20px;
+
+    .App--discussion & {
+      margin-inline-start: -20px;
+      margin-inline-end: 205px;
+    }
+  }
+}
+
+.SelectedItemsModal-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.SelectedItemsModal-item {
+  display: flex;
+  align-items: flex-start;
+  gap: 8px;
+  padding-block: 10px;
+
+  + .SelectedItemsModal-item {
+    border-top: 1px solid var(--control-bg);
+  }
+}
+
+.SelectedItemsModal-main {
+  flex: 1;
+  min-width: 0;
+  text-align: start;
+  overflow-wrap: anywhere;
+}
+
+.SelectedItemsModal-info {
+  font-size: 12px;
+  color: var(--muted-color);
+}
+
+.SelectedItemsModal-error {
+  font-size: 12px;
+  color: var(--error-color);
+}

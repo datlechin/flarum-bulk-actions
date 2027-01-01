@@ -1,0 +1,68 @@
+datlechin-bulk-actions:
+  admin:
+    permissions:
+      use_label: Dùng thao tác hàng loạt
+
+  forum:
+    bar:
+      close_button: Thôi chọn
+      label: Thao tác hàng loạt
+      partial_action_text: "{action} ({applicable}/{total})"
+      progress_text: "Đang xử lý, xong {done}/{total}"
+      select_all_button: "Chọn cả {count} mục đã tải"
+      selected_button: "Đã chọn {count}"
+      stop_button: Dừng
+
+    delete:
+      elsewhere_text: "{count, plural, other {# mục trong số đó không nằm trên trang này.}}"
+      message: Không thể hoàn tác.
+
+    discussions:
+      addTags_button: Thêm thẻ
+      addTags_success: "{count, plural, other {Đã thêm thẻ vào # thảo luận.}}"
+      addTags_title: "{count, plural, other {Thêm thẻ vào # thảo luận}}"
+      delete_success: "{count, plural, other {Đã xóa vĩnh viễn # thảo luận.}}"
+      delete_title: "{count, plural, other {Xóa vĩnh viễn # thảo luận?}}"
+      hide_success: "{count, plural, other {Đã xóa # thảo luận.}}"
+      lock_success: "{count, plural, other {Đã khóa # thảo luận.}}"
+      markAsRead_button: Đánh dấu đã đọc
+      markAsRead_success: "{count, plural, other {Đã đánh dấu đã đọc # thảo luận.}}"
+      removeTags_button: Gỡ thẻ
+      removeTags_success: "{count, plural, other {Đã gỡ thẻ khỏi # thảo luận.}}"
+      removeTags_title: "{count, plural, other {Gỡ thẻ khỏi # thảo luận}}"
+      replaceTags_button: Thay thẻ
+      replaceTags_success: "{count, plural, other {Đã thay thẻ của # thảo luận.}}"
+      replaceTags_title: "{count, plural, other {Thay thẻ của # thảo luận}}"
+      restore_success: "{count, plural, other {Đã khôi phục # thảo luận.}}"
+      sticky_success: "{count, plural, other {Đã ghim # thảo luận.}}"
+      unlock_success: "{count, plural, other {Đã mở khóa # thảo luận.}}"
+      unsticky_success: "{count, plural, other {Đã bỏ ghim # thảo luận.}}"
+
+    index:
+      select_tooltip: Chọn thảo luận
+
+    posts:
+      approve_success: "{count, plural, other {Đã duyệt # bài viết.}}"
+      delete_success: "{count, plural, other {Đã xóa vĩnh viễn # bài viết.}}"
+      delete_title: "{count, plural, other {Xóa vĩnh viễn # bài viết?}}"
+      hide_success: "{count, plural, other {Đã xóa # bài viết.}}"
+      restore_success: "{count, plural, other {Đã khôi phục # bài viết.}}"
+
+    result:
+      details_button: Chi tiết
+      failed_discussions_message: "{count, plural, other {Không thay đổi được # thảo luận.}}"
+      failed_posts_message: "{count, plural, other {Không thay đổi được # bài viết.}}"
+      retry_button: Thử lại
+      undo_button: Hoàn tác
+
+    selected_items:
+      remove_label: "Bỏ chọn: {title}"
+
+    selection:
+      discussion_label: "Chọn thảo luận: {title}"
+      post_label: "Chọn bài viết #{number} của {username}"
+      replace_button: Bỏ chọn và tiếp tục
+      replace_discussions_message: "{count, plural, other {Bạn đang chọn # thảo luận. Không thể chọn thảo luận và bài viết cùng lúc, nên các thảo luận này sẽ bị bỏ chọn.}}"
+      replace_posts_message: "{count, plural, other {Bạn đang chọn # bài viết. Không thể chọn thảo luận và bài viết cùng lúc, nên các bài viết này sẽ bị bỏ chọn.}}"
+      replace_title: Bỏ lựa chọn hiện tại?
+      select_button: Chọn
