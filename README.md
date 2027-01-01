@@ -124,6 +124,10 @@ app.initializers.add('acme-archive', () => {
 
 The endpoint is `POST /api/bulk-actions/{type}/{action}` with `{"ids": [1, 2], "params": {}}`, up to 50 ids. It answers with one result per id, holding either the item's `document` or its `errors`.
 
+## Sponsors
+
+If this extension is useful to you, you can sponsor the work via [GitHub Sponsors](https://github.com/sponsors/datlechin) or [Buy Me a Coffee](https://buymeacoffee.com/ngoquocdat).
+
 ## Links
 
 - [Discuss](https://discuss.flarum.org/d/40807)
