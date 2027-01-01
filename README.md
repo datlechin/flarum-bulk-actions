@@ -126,6 +126,7 @@ The endpoint is `POST /api/bulk-actions/{type}/{action}` with `{"ids": [1, 2], "
 
 ## Links
 
+- [Discuss](https://discuss.flarum.org/d/40807)
 - [Packagist](https://packagist.org/packages/datlechin/flarum-bulk-actions)
 - [GitHub](https://github.com/datlechin/flarum-bulk-actions)
 - [Report an issue](https://github.com/datlechin/flarum-bulk-actions/issues)
